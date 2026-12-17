@@ -2,7 +2,7 @@
 
 Search "aviator predictor" and you'll find dozens of apps promising to forecast the next crash multiplier. This guide takes an honest, evidence-based look at the **Aviator Predictor App**, the mechanics behind the **Aviator Game**, and whether these tools deliver anything beyond risk.
 
-> 🔗 **Related resource:** [LuckyJetPredict.com](https://luckyjetpredict.com) — crash game analysis and strategy guides.
+> 🔗 **Related resource:** [Aviatorpredictions.com](https://aviatorpredictions.com) — crash game analysis and strategy guides.
 
 ---
 
